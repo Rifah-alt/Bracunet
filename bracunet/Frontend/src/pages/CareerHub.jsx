@@ -700,10 +700,10 @@ const CareerHub = () => {
                     {!showRecommendationForm ? (
                       <button
                         onClick={() => setShowRecommendationForm(true)}
-                        className="w-full px-4 py-3 bg-white hover:bg-gray-50 text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600 font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 border-2 border-transparent hover:border-purple-200"
+                        className="w-full px-4 py-3 bg-white hover:bg-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 border-2 border-gray-200 hover:border-purple-300"
                       >
-                        <span className="text-xl bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text">+</span>
-                        <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text">New Request</span>
+                        <span className="text-xl bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">+</span>
+                        <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">New Request</span>
                       </button>
                     ) : (
                       <div className="bg-white rounded-xl shadow-lg p-4 border border-gray-100">
