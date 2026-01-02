@@ -112,13 +112,21 @@ export const AuthProvider = ({ children }) => {
     setError(null); // Clear any existing errors
     try {
       await apiCall("/api/auth/logout", { method: "POST" });
+    } catch (err) {
+      // Continue with logout even if API call fails
+      console.error('Logout API error:', err);
+    } finally {
+      // Always clear user data and storage
       setUser(null);
       localStorage.removeItem("user");
-      localStorage.removeItem("token"); // remove token
-    } catch (err) {
-      // Don't show logout errors - just clear the user
-      setUser(null);
-    } finally {
+      localStorage.removeItem("token");
+      sessionStorage.clear(); // Clear all session storage
+      
+      // Clear browser history to prevent back button access
+      if (window.history.state) {
+        window.history.replaceState(null, '', '/login');
+      }
+      
       setIsLoading(false);
     }
   }, [apiCall]);

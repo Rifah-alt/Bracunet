@@ -129,7 +129,7 @@ export default function RequestMentorStatus() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 p-4">
+    <div className="min-h-screen p-4" style={{backgroundColor: '#174480'}}>
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <button

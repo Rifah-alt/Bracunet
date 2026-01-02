@@ -13,7 +13,7 @@ export const MyDonationsPage = () => {
   // Check if user is verified
   if (!user?.isVerified) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center py-8">
+      <div className="min-h-screen flex items-center justify-center py-8" style={{backgroundColor: '#174480'}}>
         <div className="max-w-2xl mx-auto px-4">
           <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center">
             <div className="text-yellow-300 text-6xl mb-4">🔒</div>
@@ -77,14 +77,14 @@ export const MyDonationsPage = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <p className="text-white text-xl">Loading donations...</p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 py-8">
+    <div className="min-h-screen py-8" style={{backgroundColor: '#174480'}}>
       <div className="max-w-6xl mx-auto px-4">
         <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-6 mb-6">
           <div className="flex justify-between items-center">

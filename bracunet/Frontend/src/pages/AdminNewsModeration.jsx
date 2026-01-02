@@ -362,7 +362,7 @@ function AdminNewsModeration() {
   if (!user || user.role !== "admin") return null;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       <nav className="bg-white shadow">
         <div className="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
           <h1 className="text-xl font-bold text-blue-600">

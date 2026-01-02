@@ -16,9 +16,39 @@ export const Dashboard = () => {
 
   useEffect(() => {
     if (!user) {
-      getCurrentUser().catch(() => navigate('/login'));
+      getCurrentUser().catch(() => {
+        // Clear storage and redirect
+        localStorage.removeItem('token');
+        localStorage.removeItem('user');
+        navigate('/login', { replace: true });
+      });
     }
   }, [user, getCurrentUser, navigate]);
+
+  // Security: Prevent browser back button from accessing dashboard after logout
+  useEffect(() => {
+    const handleBeforeUnload = () => {
+      // Mark that user is navigating away
+      sessionStorage.setItem('navigatingAway', 'true');
+    };
+
+    const handlePopState = (e) => {
+      // If user presses back button, logout and redirect to login
+      logout().then(() => {
+        window.location.replace('/login');
+      });
+    };
+
+    // Prevent browser back button access
+    window.history.pushState(null, '', window.location.href);
+    window.addEventListener('popstate', handlePopState);
+    window.addEventListener('beforeunload', handleBeforeUnload);
+
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('beforeunload', handleBeforeUnload);
+    };
+  }, [logout]);
 
   useEffect(() => {
     if (!user) return;
@@ -49,13 +79,14 @@ export const Dashboard = () => {
 
   const handleLogout = async () => {
     await logout();
-    navigate('/login');
+    // Use replace to prevent going back to dashboard
+    window.location.replace('/login');
   };
   
 
   if (!user) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <p className="text-gray-500">Loading...</p>
       </div>
     );
@@ -112,7 +143,7 @@ export const Dashboard = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Improved Navigation Bar */}
       <nav className="bg-white/95 backdrop-blur-sm shadow-lg sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

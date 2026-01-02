@@ -171,7 +171,7 @@ function EventDetail() {
   
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="text-center">
           <div className="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-white"></div>
           <p className="mt-4 text-white text-xl">Loading event...</p>
@@ -182,7 +182,7 @@ function EventDetail() {
   
   if (!event) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="text-center">
           <p className="text-white text-lg">Event not found</p>
           <button
@@ -200,7 +200,7 @@ function EventDetail() {
   const isEventToday = new Date(event.eventDate).toDateString() === new Date().toDateString();
   
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Navigation */}
       <nav className="bg-white shadow">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">

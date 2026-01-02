@@ -256,8 +256,8 @@ const ForumDetail = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-purple-50 p-6">
-      <h1 className="text-3xl font-bold text-gray-800 mb-6">Group Forum</h1>
+    <div className="min-h-screen p-6" style={{backgroundColor: '#174480'}}>
+      <h1 className="text-3xl font-bold text-white mb-6">Group Forum</h1>
 
       {/* New Post */}
       <div className="mb-6">

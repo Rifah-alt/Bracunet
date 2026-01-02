@@ -25,7 +25,7 @@ const MyMentorshipRequests = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 p-8">
+    <div className="min-h-screen p-8" style={{backgroundColor: '#174480'}}>
       <div className="max-w-4xl mx-auto bg-white rounded-lg shadow p-6">
         <h2 className="text-2xl font-bold text-blue-600 mb-4">
           📩 My Mentorship Requests

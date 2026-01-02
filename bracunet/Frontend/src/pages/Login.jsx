@@ -14,7 +14,26 @@ export const Login = () => {
   // Clear any previous errors when login page mounts
   useEffect(() => {
     clearError();
+    // Clear any leftover authentication data
+    localStorage.removeItem('user');
+    localStorage.removeItem('token');
+    sessionStorage.clear();
   }, [clearError]);
+
+  // Prevent back navigation to protected pages
+  useEffect(() => {
+    window.history.pushState(null, '', window.location.href);
+    
+    const handlePopState = () => {
+      window.history.pushState(null, '', window.location.href);
+    };
+
+    window.addEventListener('popstate', handlePopState);
+
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+    };
+  }, []);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -25,7 +44,8 @@ export const Login = () => {
     e.preventDefault();
     try {
       await login(formData.email, formData.password);
-      navigate('/dashboard');
+      // Use replace to prevent going back to login
+      window.location.replace('/dashboard');
     } catch (err) {
       // Error is handled by context
     }

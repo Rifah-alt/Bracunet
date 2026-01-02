@@ -253,7 +253,7 @@ const InterestGroupDetail = () => {
   if (!group) return <p className="text-center mt-10">Group not found</p>;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 p-6">
+    <div className="min-h-screen p-6" style={{backgroundColor: '#174480'}}>
       <div className="max-w-4xl mx-auto">
         <button
           onClick={() => navigate('/interest-groups')}

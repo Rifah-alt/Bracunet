@@ -27,7 +27,7 @@ export const DonationsPage = () => {
   // Check if user is verified
   if (!user?.isVerified) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center py-8">
+      <div className="min-h-screen flex items-center justify-center py-8" style={{backgroundColor: '#174480'}}>
         <div className="max-w-2xl mx-auto px-4">
           <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center">
             <div className="text-yellow-300 text-6xl mb-4">🔒</div>
@@ -115,7 +115,7 @@ export const DonationsPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Modern Sticky Navigation */}
       <nav className="bg-white/95 backdrop-blur-sm shadow-lg sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

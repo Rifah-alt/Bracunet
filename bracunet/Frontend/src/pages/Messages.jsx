@@ -35,7 +35,7 @@ export default function Messages() {
   }, [selectedUser]);
 
   return (
-    <div className="min-h-screen p-6 bg-gradient-to-br from-blue-500 to-purple-600 flex gap-6">
+    <div className="min-h-screen p-6 flex gap-6" style={{backgroundColor: '#174480'}}>
       <div className="w-1/4 bg-white/20 rounded-lg p-4">
         <h3 className="text-white font-bold mb-2">Contacts</h3>
         {contacts.map((c) => (

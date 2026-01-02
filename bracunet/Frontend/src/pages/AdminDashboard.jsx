@@ -113,7 +113,7 @@ const AdminDashboard = () => {
   const cardClass = "bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl border border-white/40 p-6";
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 p-6">
+    <div className="min-h-screen p-6" style={{backgroundColor: '#174480'}}>
       <div className="max-w-7xl mx-auto">
         <div className="flex items-center justify-between mb-6">
           <button

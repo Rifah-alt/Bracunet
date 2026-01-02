@@ -53,7 +53,7 @@ const ForumList = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="text-white text-xl">Loading forums...</div>
       </div>
     );
@@ -61,7 +61,7 @@ const ForumList = () => {
 
   if (error) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+      <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
         <nav className="bg-white shadow">
           <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
             <h1 className="text-2xl font-bold text-blue-600">BracuNet</h1>
@@ -83,7 +83,7 @@ const ForumList = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       <nav className="bg-white shadow">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
           <h1 className="text-2xl font-bold text-blue-600">BracuNet</h1>

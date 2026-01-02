@@ -28,7 +28,7 @@ export const CreateCampaignPage = () => {
   // Check if user is verified
   if (!user?.isVerified) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center py-8">
+      <div className="min-h-screen flex items-center justify-center py-8" style={{backgroundColor: '#174480'}}>
         <div className="max-w-2xl mx-auto px-4">
           <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center">
             <div className="text-yellow-300 text-6xl mb-4">🔒</div>
@@ -96,7 +96,7 @@ export const CreateCampaignPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 py-8">
+    <div className="min-h-screen py-8" style={{backgroundColor: '#174480'}}>
       <div className="max-w-3xl mx-auto px-4">
         <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8">
           <div className="flex justify-between items-center mb-6">

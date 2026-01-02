@@ -226,7 +226,7 @@ const InterestGroupChat = () => {
   if (!group) return <p className="text-center mt-10">Group not found</p>;
 
   return (
-    <div className="min-h-screen bg-gray-100 flex">
+    <div className="min-h-screen flex" style={{backgroundColor: '#174480'}}>
       {selectedCallUser && (
         <CallPanel
           counterpartName={selectedCallUser.name}

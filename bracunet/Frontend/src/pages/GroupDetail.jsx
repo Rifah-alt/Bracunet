@@ -242,7 +242,7 @@ export default function GroupDetail() {
   };
 
   if (!group) return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+    <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
       <div className="text-center">
         <div className="inline-block animate-spin rounded-full h-12 w-12 border-4 border-blue-500 border-t-transparent mb-4"></div>
         <p className="text-gray-600">Loading group...</p>
@@ -251,7 +251,7 @@ export default function GroupDetail() {
   );
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Modern Navbar */}
       <nav className="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

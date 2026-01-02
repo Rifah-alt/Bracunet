@@ -139,7 +139,7 @@ export const AlumniDirectory = () => {
 
   if (!user) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <p className="text-white">Loading...</p>
       </div>
     );
@@ -147,7 +147,7 @@ export const AlumniDirectory = () => {
 
   if (!user.isVerified && user.role !== 'admin') {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+      <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
         <nav className="bg-white shadow">
           <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <h1 className="text-2xl font-bold text-blue-600 cursor-pointer" onClick={() => navigate('/dashboard')}>
@@ -178,7 +178,7 @@ export const AlumniDirectory = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Modern Sticky Navigation */}
       <nav className="bg-white/95 backdrop-blur-sm shadow-lg sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

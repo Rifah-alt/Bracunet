@@ -243,7 +243,7 @@ function NewsList() {
 
   // ---------- RENDER ----------
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Modern Sticky Navbar */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

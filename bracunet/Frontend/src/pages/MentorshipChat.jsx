@@ -383,7 +383,7 @@ const MentorshipChat = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gray-100 flex">
+    <div className="min-h-screen flex" style={{backgroundColor: '#174480'}}>
       <div className="max-w-7xl mx-auto w-full flex h-screen">
         {/* Left Sidebar - Conversations */}
         <div className="w-80 bg-white border-r flex flex-col">

@@ -30,7 +30,7 @@ export const DonationSuccessPage = () => {
 
   if (confirming) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center">
           <div className="animate-spin rounded-full h-16 w-16 border-b-2 border-white mx-auto mb-4"></div>
           <p className="text-white text-xl">Confirming your donation...</p>
@@ -41,7 +41,7 @@ export const DonationSuccessPage = () => {
 
   if (error) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center max-w-md">
           <div className="text-red-500 text-6xl mb-4">✗</div>
           <h1 className="text-3xl font-bold text-white mb-4">Payment Error</h1>
@@ -58,7 +58,7 @@ export const DonationSuccessPage = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+    <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
       <div className="bg-white/20 backdrop-blur-sm rounded-lg shadow-lg p-8 text-center max-w-md">
         <div className="text-green-500 text-6xl mb-4">✓</div>
         <h1 className="text-3xl font-bold text-white mb-4">Thank You!</h1>

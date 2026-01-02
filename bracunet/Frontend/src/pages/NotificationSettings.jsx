@@ -118,14 +118,14 @@ export default function NotificationSettings() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <div className="text-white text-xl">Loading preferences...</div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 py-8 px-4">
+    <div className="min-h-screen py-8 px-4" style={{backgroundColor: '#174480'}}>
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="bg-white/20 backdrop-blur-sm rounded-xl shadow-lg p-6 mb-6">

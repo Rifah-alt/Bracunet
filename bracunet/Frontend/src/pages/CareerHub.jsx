@@ -314,7 +314,7 @@ const CareerHub = () => {
   // Loading state
   if (!user || (user.isVerified && loading)) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center" style={{backgroundColor: '#174480'}}>
         <p className="text-white">Loading...</p>
       </div>
     );
@@ -323,7 +323,7 @@ const CareerHub = () => {
   // Not verified - show verification required page
   if (!user.isVerified) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-500 to-purple-600">
+      <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
         {/* Header */}
         <nav className="bg-white shadow">
           <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
@@ -375,7 +375,7 @@ const CareerHub = () => {
 
   // Verified user - show the main page
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500">
+    <div className="min-h-screen" style={{backgroundColor: '#174480'}}>
       {/* Modern Sticky Navbar */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
